@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="900" height="248" role="img" aria-label="Tech Automation and AI Stack">
+  <defs>
+    <linearGradient id="sbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b18"/>
+      <stop offset="50%" stop-color="#171a3e"/>
+      <stop offset="100%" stop-color="#0b2d4d"/>
+    </linearGradient>
+    <linearGradient id="sacc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <clipPath id="sc"><rect x="2" y="2" width="896" height="244" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#sc)">
+    <rect width="900" height="248" fill="url(#sbg)"/>
+    <rect width="900" height="36" fill="#0b1120" fill-opacity="0.78"/>
+    <line x1="0" y1="36" x2="900" y2="36" stroke="#818cf8" stroke-opacity="0.2"/>
+
+    <!-- RGB Blinking Dots -->
+    <circle cx="26" cy="18" r="4.5" fill="#ef4444"><animate attributeName="opacity" values="1;0.3;1" dur="2.1s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="42" cy="18" r="4.5" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="2.1s" begin="1.1s" repeatCount="indefinite"/></circle>
+    <circle cx="58" cy="18" r="4.5" fill="#3b82f6"><animate attributeName="opacity" values="1;0.3;1" dur="2.1s" begin="1.8s" repeatCount="indefinite"/></circle>
+
+    <text x="80" y="22" fill="#cbd5e1" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11.5">$ stack.config.json &#8212; tech_automation_ai<tspan fill="#c084fc"><animate attributeName="opacity" values="1;0;1" dur="0.95s" repeatCount="indefinite"/>&#9610;</tspan></text>
+    <rect x="752" y="8" width="124" height="20" rx="10" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5"/>
+    <text x="814" y="22" text-anchor="middle" fill="#c7d2fe" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" letter-spacing="0.6">15 CORE TOOLS</text>
+
+    <!-- Row 1: Frontend -->
+    <rect x="26" y="48" width="848" height="54" rx="12" fill="#0b1120" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.28"/>
+    <rect x="42" y="61" width="106" height="28" rx="8" fill="#172554" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="95" y="79" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="700">FRONTEND</text>
+
+    <rect x="164" y="60" width="108" height="30" rx="8" fill="#1e293b" stroke="#f97316" stroke-opacity="0.55"/>
+    <circle cx="179" cy="75" r="3" fill="#f97316"/><text x="223" y="79" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">HTML5</text>
+
+    <rect x="281" y="60" width="108" height="30" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.55"/>
+    <circle cx="296" cy="75" r="3" fill="#3b82f6"/><text x="340" y="79" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">CSS3</text>
+
+    <rect x="398" y="60" width="108" height="30" rx="8" fill="#1e293b" stroke="#facc15" stroke-opacity="0.55"/>
+    <circle cx="413" cy="75" r="3" fill="#facc15"/><text x="457" y="79" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">JavaScript</text>
+
+    <rect x="515" y="60" width="108" height="30" rx="8" fill="#1e293b" stroke="#22d3ee" stroke-opacity="0.55"/>
+    <circle cx="530" cy="75" r="3" fill="#22d3ee"/><text x="574" y="79" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">Tailwind</text>
+
+    <rect x="632" y="60" width="108" height="30" rx="8" fill="#1e293b" stroke="#94a3b8" stroke-opacity="0.55"/>
+    <circle cx="647" cy="75" r="3" fill="#e2e8f0"/><text x="691" y="79" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">GH Pages</text>
+
+    <rect x="749" y="60" width="108" height="30" rx="8" fill="#1e293b" stroke="#cbd5e1" stroke-opacity="0.55"/>
+    <circle cx="764" cy="75" r="3" fill="#f8fafc"/><text x="808" y="79" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">Vercel</text>
+
+    <!-- Row 2: Backend & Automation -->
+    <rect x="26" y="114" width="848" height="54" rx="12" fill="#0b1120" fill-opacity="0.72" stroke="#818cf8" stroke-opacity="0.28"/>
+    <rect x="42" y="127" width="106" height="28" rx="8" fill="#1e1b4b" stroke="#818cf8" stroke-opacity="0.45"/>
+    <text x="95" y="145" text-anchor="middle" fill="#c7d2fe" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="700">BACKEND</text>
+
+    <rect x="164" y="126" width="108" height="30" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.55"/>
+    <circle cx="179" cy="141" r="3" fill="#38bdf8"/><text x="223" y="145" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">Python</text>
+
+    <rect x="281" y="126" width="108" height="30" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-opacity="0.55"/>
+    <circle cx="296" cy="141" r="3" fill="#60a5fa"/><text x="340" y="145" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">GH Actions</text>
+
+    <rect x="398" y="126" width="108" height="30" rx="8" fill="#1e293b" stroke="#34d399" stroke-opacity="0.55"/>
+    <circle cx="413" cy="141" r="3" fill="#34d399"/><text x="457" y="145" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">Supabase</text>
+
+    <rect x="515" y="126" width="108" height="30" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-opacity="0.55"/>
+    <circle cx="530" cy="141" r="3" fill="#fbbf24"/><text x="574" y="145" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">Firebase</text>
+
+    <rect x="632" y="126" width="108" height="30" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-opacity="0.55"/>
+    <circle cx="647" cy="141" r="3" fill="#0ea5e9"/><text x="691" y="145" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">Telegram</text>
+
+    <rect x="749" y="126" width="108" height="30" rx="8" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.55"/>
+    <circle cx="764" cy="141" r="3" fill="#a855f7"/><text x="808" y="145" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">Make.com</text>
+
+    <!-- Row 3: AI & Creative + Live Status Box -->
+    <rect x="26" y="180" width="848" height="54" rx="12" fill="#0b1120" fill-opacity="0.72" stroke="#c084fc" stroke-opacity="0.28"/>
+    <rect x="42" y="193" width="106" height="28" rx="8" fill="#2e1065" stroke="#c084fc" stroke-opacity="0.45"/>
+    <text x="95" y="211" text-anchor="middle" fill="#e9d5ff" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="700">AI / WORK</text>
+
+    <rect x="164" y="192" width="128" height="30" rx="8" fill="#1e293b" stroke="#2dd4bf" stroke-opacity="0.55"/>
+    <circle cx="179" cy="207" r="3" fill="#2dd4bf"/><text x="234" y="211" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">AI Workflows</text>
+
+    <rect x="304" y="192" width="102" height="30" rx="8" fill="#1e293b" stroke="#06b6d4" stroke-opacity="0.55"/>
+    <circle cx="319" cy="207" r="3" fill="#06b6d4"/><text x="360" y="211" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">Canva</text>
+
+    <rect x="418" y="192" width="94" height="30" rx="8" fill="#1e293b" stroke="#f43f5e" stroke-opacity="0.55"/>
+    <circle cx="433" cy="207" r="3" fill="#f43f5e"/><text x="470" y="211" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700">Git</text>
+
+    <!-- Live terminal status box filling the right side evenly -->
+    <rect x="532" y="192" width="325" height="30" rx="8" fill="#070b18" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <circle cx="548" cy="207" r="3.5" fill="#22c55e"><animate attributeName="opacity" values="1;0.25;1" dur="1.3s" repeatCount="indefinite"/></circle>
+    <text x="560" y="211" fill="#7dd3fc" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11">&gt; mode: shipping_more_tools_2027<tspan fill="#38bdf8"><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>&#9610;</tspan></text>
+
+    <rect x="0" y="244" width="900" height="4" fill="url(#sacc)"/>
+  </g>
+  <rect x="2" y="2" width="896" height="244" rx="18" fill="none" stroke="url(#sacc)" stroke-opacity="0.42" stroke-width="1.8"/>
+</svg>
