@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 136" width="900" height="136" role="img" aria-label="Sarkari Photo Resizer">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b18"/>
+      <stop offset="55%" stop-color="#0f2035"/>
+      <stop offset="100%" stop-color="#09343b"/>
+    </linearGradient>
+    <radialGradient id="g2" cx="90%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="acc2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="sh2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#dcfce7" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c2"><rect x="2" y="2" width="896" height="132" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#c2)">
+    <rect width="900" height="136" fill="url(#bg2)"/>
+    <rect width="900" height="136" fill="url(#g2)"/>
+    <rect width="900" height="34" fill="#0b1120" fill-opacity="0.72"/>
+    <line x1="0" y1="34" x2="900" y2="34" stroke="#34d399" stroke-opacity="0.18"/>
+
+    <!-- RGB Blinking Dots -->
+    <circle cx="26" cy="17" r="4.5" fill="#ef4444"><animate attributeName="opacity" values="1;0.3;1" dur="2.1s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="42" cy="17" r="4.5" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="2.1s" begin="1s" repeatCount="indefinite"/></circle>
+    <circle cx="58" cy="17" r="4.5" fill="#3b82f6"><animate attributeName="opacity" values="1;0.3;1" dur="2.1s" begin="1.7s" repeatCount="indefinite"/></circle>
+
+    <!-- Address bar + blinking cursor -->
+    <rect x="78" y="7" width="490" height="20" rx="6" fill="#070b18" stroke="#34d399" stroke-opacity="0.32"/>
+    <text x="90" y="21" fill="#6ee7b7" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11">$ https://sahilansari-ui.github.io/sarkariphotoresizer/<tspan fill="#34d399"><animate attributeName="opacity" values="1;0;1" dur="0.95s" repeatCount="indefinite"/>&#9610;</tspan></text>
+
+    <!-- Live pill -->
+    <rect x="768" y="7" width="106" height="20" rx="10" fill="#052e16" stroke="#22c55e" stroke-opacity="0.6"/>
+    <circle cx="783" cy="17" r="3.5" fill="#22c55e"><animate attributeName="opacity" values="1;0.25;1" dur="1.5s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <text x="794" y="21" fill="#86efac" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" letter-spacing="0.6">LIVE &#8226; 2027</text>
+
+    <!-- Crop/Resize Vector Icon -->
+    <rect x="26" y="52" width="60" height="60" rx="14" fill="#0f172a" stroke="#34d399" stroke-opacity="0.6" stroke-width="1.5"/>
+    <path d="M40 74 V66 H48 M64 66 H72 V74 M72 90 V98 H64 M48 98 H40 V90" fill="none" stroke="#34d399" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="49" y="75" width="14" height="14" rx="3" fill="#38bdf8" fill-opacity="0.85"/>
+
+    <!-- Tool Details -->
+    <text x="106" y="76" fill="#f8fafc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="800" letter-spacing="-0.3">Sarkari Photo Resizer</text>
+    <text x="106" y="99" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Exact KB &amp; pixel resizing for SSC, UPSC, NEET, RRB &amp; PAN forms</text>
+    <text x="106" y="119" fill="#34d399" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.8">&gt; free &#8226; exact_20kb_50kb &#8226; client_side_private<tspan fill="#dcfce7"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>_</tspan></text>
+
+    <!-- Open CTA Button -->
+    <rect x="708" y="62" width="166" height="44" rx="12" fill="url(#acc2)"/>
+    <text x="791" y="89" text-anchor="middle" fill="#070b18" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="800" letter-spacing="0.7">OPEN TOOL &#8599;</text>
+
+    <!-- Bottom Shimmer Rail -->
+    <rect x="0" y="132" width="900" height="4" fill="#1e293b"/>
+    <rect x="-240" y="132" width="240" height="4" fill="url(#sh2)">
+      <animate attributeName="x" values="-240;900" dur="3.8s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="2" y="2" width="896" height="132" rx="18" fill="none" stroke="url(#acc2)" stroke-opacity="0.45" stroke-width="1.8"/>
+</svg>
