@@ -30,17 +30,33 @@
 
 ---
 
-## 🚀 Reb ToolBox — Live Web Utilities (2026–2027)
+## 🚀 Live Web Utilities — Click Any Card to Launch
 
-Fast, mobile-first web tools built for Indian students, exam aspirants &amp; job seekers. **No account required. No server file uploads. Zero watermarks.**
+<div align="center">
 
-| Status | Product | Core Use Case | Launch |
-| :---: | :--- | :--- | :---: |
-| ![LIVE](https://img.shields.io/badge/LIVE-16a34a?style=flat-square) | **📄 NotePress Pro** | Converts dark coaching PDFs (PW, Allen, Unacademy) into white, ink-saving A4 printable books | [![Open Tool](https://img.shields.io/badge/Open_Tool_%E2%86%92-2563EB?style=flat-square)](https://sahilansari-ui.github.io/notepress/) |
-| ![LIVE](https://img.shields.io/badge/LIVE-16a34a?style=flat-square) | **📸 Sarkari Photo Resizer** | Exact KB &amp; pixel resizing for SSC, UPSC, NEET, RRB &amp; PAN photos, signatures and thumbs | [![Open Tool](https://img.shields.io/badge/Open_Tool_%E2%86%92-2563EB?style=flat-square)](https://sahilansari-ui.github.io/sarkariphotoresizer/) |
-| ![LIVE](https://img.shields.io/badge/LIVE-16a34a?style=flat-square) | **💼 RebResume &amp; Biodata** | Clean 1-page job resumes &amp; marriage biodata PDFs exported straight from mobile | [![Open Tool](https://img.shields.io/badge/Open_Tool_%E2%86%92-2563EB?style=flat-square)](https://sahilansari-ui.github.io/resumebiodata/) |
-| ![LIVE](https://img.shields.io/badge/LIVE-16a34a?style=flat-square) | **⌨️ RebTyping &amp; Calculators** | Backspace-lock exam typing tests (Net WPM/accuracy) + Age &amp; Negative Marking calculators | [![Open Tool](https://img.shields.io/badge/Open_Tool_%E2%86%92-2563EB?style=flat-square)](https://sahilansari-ui.github.io/rebtyping/) |
-| ![NEXT](https://img.shields.io/badge/NEXT-f59e0b?style=flat-square) | **✨ Upcoming Tools (2027)** | More lightweight PDF, student productivity &amp; daily utility micro-apps in development | [![Visit Hub](https://img.shields.io/badge/Explore_Hub_%E2%86%92-7C3AED?style=flat-square)](https://sahilansari-ui.github.io/) |
+<a href="https://sahilansari-ui.github.io/notepress/">
+  <img width="100%" src="./tools-1-notepress.svg" alt="NotePress Pro" />
+</a>
+
+<br/>
+
+<a href="https://sahilansari-ui.github.io/sarkariphotoresizer/">
+  <img width="100%" src="./tools-2-resizer.svg" alt="Sarkari Photo Resizer" />
+</a>
+
+<br/>
+
+<a href="https://sahilansari-ui.github.io/resumebiodata/">
+  <img width="100%" src="./tools-3-resume.svg" alt="RebResume & Biodata" />
+</a>
+
+<br/>
+
+<a href="https://sahilansari-ui.github.io/rebtyping/">
+  <img width="100%" src="./tools-4-typing.svg" alt="RebTyping & Calculators" />
+</a>
+
+</div>
 
 ---
 
@@ -57,51 +73,18 @@ Fast, mobile-first web tools built for Indian students, exam aspirants &amp; job
 
 ---
 
-## ⚡ How I Build &amp; Scale Websites
+## ⚡ Build &amp; Scale Pipeline
 
 <div align="center">
-
-| Phase 1 — Build | Phase 2 — SEO | Phase 3 — Automate |
-| :---: | :---: | :---: |
-| ![Step 1](https://img.shields.io/badge/01._HTML/JS_Tool-2563EB?style=for-the-badge) | ![Step 2](https://img.shields.io/badge/02._Python_SEO-0284C7?style=for-the-badge) | ![Step 3](https://img.shields.io/badge/03._GitHub_Actions-4F46E5?style=for-the-badge) |
-| **Phase 4 — Growth** | **Phase 5 — Discovery** | **Phase 6 — Retain** |
-| ![Step 4](https://img.shields.io/badge/04._Share_Widget-16A34A?style=for-the-badge) | ![Step 5](https://img.shields.io/badge/05._Google_%26_Bing-7C3AED?style=for-the-badge) | ![Step 6](https://img.shields.io/badge/06._Telegram_Funnel-0EA5E9?style=for-the-badge) |
-
+  <img width="100%" src="./workflow.svg" alt="How I Build and Scale Websites" />
 </div>
 
 ---
 
-## 🛠️ Tech, Design &amp; Automation Stack
+## 🛠️ Tech, Automation &amp; AI Stack
 
 <div align="center">
-
-**Frontend &amp; Hosting**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-<br/>
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-181717?style=for-the-badge&logo=githubpages&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-<br/>
-
-**Automation, Backend &amp; SEO**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-<br/>
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Telegram API](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-![Make.com](https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white)
-
-<br/>
-
-**AI &amp; Creative Workflow**  
-![Prompt Engineering](https://img.shields.io/badge/AI_Workflows-0f766e?style=for-the-badge&logo=openai&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
+  <img width="100%" src="./stack.svg" alt="Tech, Automation and AI Stack" />
 </div>
 
 ---
@@ -110,15 +93,15 @@ Fast, mobile-first web tools built for Indian students, exam aspirants &amp; job
 
 <div align="center">
 
-<img width="480" src="https://github-readme-stats.vercel.app/api?username=Sahilansari-ui&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1120&title_color=38bdf8&icon_color=818cf8" alt="Sahil's GitHub Stats" />
+<img width="480" src="https://github-readme-stats.vercel.app/api?username=Sahilansari-ui&show_icons=true&theme=tokyonight&hide_border=false&border_color=1e3a8a&border_radius=14&bg_color=070b18&title_color=38bdf8&icon_color=818cf8" alt="Sahil's GitHub Stats" />
 
 <br/>
 
-<img width="480" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sahilansari-ui&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1120&title_color=38bdf8" alt="Top Languages" />
+<img width="480" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sahilansari-ui&layout=compact&theme=tokyonight&hide_border=false&border_color=1e3a8a&border_radius=14&bg_color=070b18&title_color=38bdf8" alt="Top Languages" />
 
 <br/>
 
-<img width="480" src="https://streak-stats.demolab.com/?user=Sahilansari-ui&theme=tokyonight&hide_border=true&background=0b1120&stroke=1e293b&ring=818cf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
+<img width="480" src="https://streak-stats.demolab.com/?user=Sahilansari-ui&theme=tokyonight&hide_border=false&border=1e3a8a&border_radius=14&background=070b18&stroke=1e293b&ring=818cf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
 
 </div>
 
