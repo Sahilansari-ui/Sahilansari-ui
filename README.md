@@ -1,13 +1,13 @@
-<!-- ==================== HERO WAVE HEADER ==================== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:0f766e&height=210&section=header&text=Sahil%20Ansari&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Founder%20%E2%80%A2%20Reb%20ToolBox%20%26%20RebWell%20Co.%20%E2%80%A2%20Web%20Tools%20%26%20AI%20Workflows&descAlignY=60&descSize=16&animation=fadeIn" alt="Sahil Ansari Banner" />
+<h1>Hi, I'm Sahil Ansari 👋</h1>
+<h3>Founder • Reb ToolBox &amp; RebWell Co. • Web Tools &amp; AI Workflows</h3>
 
-<a href="https://sahilansari-ui.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+100%25+Free+Browser+Tools+for+India;Zero+Login+%E2%80%A2+Zero+Watermark+%E2%80%A2+Client-Side+Privacy;Programmatic+SEO+%2B+GitHub+Actions+Automation;Scaling+Reb+ToolBox+%26+RebWell+Co.+Ecosystem+(2026%E2%80%932027)" alt="Typing SVG" />
+<a href="[https://sahilansari-ui.github.io/](https://sahilansari-ui.github.io/)">
+  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+100%25+Free+Browser+Tools+for+India;Zero+Login+%E2%80%A2+Zero+Watermark+%E2%80%A2+Client-Side+Privacy;Programmatic+SEO+%2B+GitHub+Actions+Automation;Scaling+Reb+ToolBox+%26+RebWell+Co.+Ecosystem+(2026%E2%80%932027](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+100%25+Free+Browser+Tools+for+India;Zero+Login+%E2%80%A2+Zero+Watermark+%E2%80%A2+Client-Side+Privacy;Programmatic+SEO+%2B+GitHub+Actions+Automation;Scaling+Reb+ToolBox+%26+RebWell+Co.+Ecosystem+(2026%E2%80%932027))" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
 [![Reb ToolBox Hub](https://img.shields.io/badge/Reb_ToolBox-Live_All--in--One_Hub-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sahilansari-ui.github.io/)
 [![Telegram Channel](https://img.shields.io/badge/Telegram-@rebtoolbox__in-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rebtoolbox_in)
@@ -15,14 +15,13 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Sahilansari-ui&label=Profile+Views&color=0f766e&style=for-the-badge" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/Sahilansari-ui?label=Followers&style=for-the-badge&color=4f46e5" alt="GitHub Followers" />
+<img src="[https://komarev.com/ghpvc/?username=Sahilansari-ui&label=Profile+Views&color=0f766e&style=for-the-badge](https://komarev.com/ghpvc/?username=Sahilansari-ui&label=Profile+Views&color=0f766e&style=for-the-badge)" alt="Profile Views" />
+<img src="[https://img.shields.io/github/followers/Sahilansari-ui?label=Followers&style=for-the-badge&color=4f46e5](https://img.shields.io/github/followers/Sahilansari-ui?label=Followers&style=for-the-badge&color=4f46e5)" alt="GitHub Followers" />
 
 </div>
 
 ---
 
-<!-- ==================== LIVE PRODUCT ECOSYSTEM ==================== -->
 ## 🚀 Reb ToolBox — Live Web Utilities (2026–2027)
 
 Fast, mobile-first web tools built for Indian students, exam aspirants & job seekers. **No account required. No server file uploads. Zero watermarks.**
@@ -37,12 +36,11 @@ Fast, mobile-first web tools built for Indian students, exam aspirants & job see
 
 ---
 
-<!-- ==================== EXPANDABLE ECOSYSTEM ==================== -->
 <details>
 <summary><b>📂 Click to Explore More RebWell Co. Projects & Digital Ecosystem</b></summary>
 <br/>
 
-- **🛠️ Micro-Tools & Prototypes:** Exploring browser-based finance trackers, typing drills, resume generators, quiz apps (`RebQuizeVerse`), and voice-first bookkeeping concepts (`AI Khatabook`).
+- **🛠️ Micro-Tools & Prototypes:** Browser-based finance trackers, typing drills, resume generators, quiz apps (`RebQuizeVerse`), and voice-first bookkeeping concepts (`AI Khatabook`).
 - **⚙️ Automated Publishing Pipelines:** Python scripts, GitHub Actions, RSS-to-social workflows, Make.com webhooks, and Telegram distribution bots.
 - **🎵 RebWell Records:** Independent digital music label producing & releasing AI-assisted tracks across multiple genres.
 - **📚 Digital Publishing:** Print & digital creator tools and books published under **RebWell Co.** (including Amazon KDP).
@@ -51,7 +49,6 @@ Fast, mobile-first web tools built for Indian students, exam aspirants & job see
 
 ---
 
-<!-- ==================== TECH & AUTOMATION STACK ==================== -->
 ## 🛠️ Tech, Design & Automation Stack
 
 <div align="center">
@@ -81,31 +78,40 @@ Fast, mobile-first web tools built for Indian students, exam aspirants & job see
 
 ---
 
-<!-- ==================== LIVE GITHUB ANALYTICS ==================== -->
 ## 📊 Live GitHub Stats & Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sahilansari-ui&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=14b8a6" alt="Sahil's GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sahilansari-ui&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="Top Languages" />
+<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Sahilansari-ui&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=14b8a6](https://github-readme-stats.vercel.app/api?username=Sahilansari-ui&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=14b8a6)" alt="Sahil's GitHub Stats" />
+<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sahilansari-ui&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8](https://github-readme-stats.vercel.app/api/top-langs/?username=Sahilansari-ui&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8)" alt="Top Languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=Sahilansari-ui&theme=tokyonight&hide_border=true&background=0d1117&stroke=1e293b&ring=14b8a6&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
+<img src="[https://streak-stats.demolab.com/?user=Sahilansari-ui&theme=tokyonight&hide_border=true&background=0d1117&stroke=1e293b&ring=14b8a6&fire=38bdf8&currStreakLabel=38bdf8](https://streak-stats.demolab.com/?user=Sahilansari-ui&theme=tokyonight&hide_border=true&background=0d1117&stroke=1e293b&ring=14b8a6&fire=38bdf8&currStreakLabel=38bdf8)" alt="GitHub Streak" />
 
 <br/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sahilansari-ui&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=e2e8f0&line=14b8a6&point=38bdf8" alt="Contribution Activity Graph" />
+<img width="98%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Sahilansari-ui&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=e2e8f0&line=14b8a6&point=38bdf8](https://github-readme-activity-graph.vercel.app/graph?username=Sahilansari-ui&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=e2e8f0&line=14b8a6&point=38bdf8)" alt="Contribution Activity Graph" />
 
 </div>
 
 ---
 
-<!-- ==================== CORE ARCHITECTURE ==================== -->
 ## ⚡ How I Build & Scale Websites
 
-```text
-  [ Lightweight HTML/JS Tool ]  ──▶  [ Programmatic SEO (Python) ]  ──▶  [ GitHub Actions Auto-Build ]
-               │                                                                     │
-               ▼                                                                     ▼
-  [ Shared Viral Share Widget ]  ──▶  [ Google + Bing + AI Indexing ] ──▶  [ Telegram & Social Funnel ]
+<pre>
+[ Lightweight HTML/JS Tool ]  --&gt;  [ Programmatic SEO (Python) ]  --&gt;  [ GitHub Actions Auto-Build ]
+             |                                                                     |
+             v                                                                     v
+[ Shared Viral Share Widget ]  --&gt;  [ Google + Bing + AI Indexing ] --&gt;  [ Telegram &amp; Social Funnel ]
+</pre>
+
+---
+
+<div align="center">
+
+### 🤝 Connect &amp; Support Free Tools
+
+If any **Reb ToolBox** utility saved you time or money, consider starring the repo or sharing **[sahilansari-ui.github.io](https://sahilansari-ui.github.io/)** with a student or friend.
+
+</div>
