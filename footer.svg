@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" width="900" height="150" role="img" aria-label="Connect and Support Reb ToolBox">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b18"/>
+      <stop offset="50%" stop-color="#171a3e"/>
+      <stop offset="100%" stop-color="#0c3b5c"/>
+    </linearGradient>
+    <radialGradient id="fglow" cx="85%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="faccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <pattern id="fgrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="fclip">
+      <rect x="2" y="2" width="896" height="146" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fclip)">
+    <rect x="0" y="0" width="900" height="150" fill="url(#fbg)"/>
+    <rect x="0" y="0" width="900" height="150" fill="url(#fgrid)"/>
+    <rect x="0" y="0" width="900" height="150" fill="url(#fglow)"/>
+    <rect x="0" y="145" width="900" height="5" fill="url(#faccent)"/>
+
+    <rect x="44" y="24" width="218" height="24" rx="12" fill="#0f172a" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <circle cx="60" cy="36" r="4" fill="#22c55e">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="72" y="40" fill="#bae6fd" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">CONNECT &#8226; SUPPORT FREE TOOLS</text>
+
+    <text x="44" y="88" fill="#f8fafc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="29" font-weight="800" letter-spacing="-0.4">Like Reb ToolBox? Star &amp; Share!</text>
+    <text x="44" y="114" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14" font-weight="500">Free, private browser tools built to save students time &amp; printing costs.</text>
+
+    <rect x="612" y="48" width="244" height="54" rx="14" fill="#0b1120" fill-opacity="0.78" stroke="#818cf8" stroke-opacity="0.5"/>
+    <text x="734" y="72" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="700">sahilansari-ui.github.io</text>
+    <text x="734" y="90" text-anchor="middle" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11">All-in-One Free Toolkit Hub</text>
+  </g>
+
+  <rect x="2" y="2" width="896" height="146" rx="18" fill="none" stroke="url(#faccent)" stroke-opacity="0.42" stroke-width="2"/>
+</svg>
