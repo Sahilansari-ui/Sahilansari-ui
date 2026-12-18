@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://sahilansari-ui.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2800&pause=900&color=0284C7&center=true&vCenter=true&width=720&lines=Building+Free+Browser+Tools+for+India;Zero+Login+%E2%80%A2+Zero+Watermark+%E2%80%A2+Private;Python+%2B+GitHub+Actions+SEO+Automation;Scaling+Reb+ToolBox+%26+RebWell+Co.+(2026%E2%80%932027)" alt="Running Blue Intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Free+Browser+Tools+for+India;Zero+Login+%E2%80%A2+Zero+Watermark+%E2%80%A2+Private;Python+%2B+GitHub+Actions+SEO+Automation;Scaling+Reb+ToolBox+%26+RebWell+Co.+(2026%E2%80%932027)" alt="Running Blue Intro" />
 </a>
 
 <br/>
@@ -60,16 +60,13 @@
 
 ---
 
-<details>
-<summary><b>📂 Click to Explore More RebWell Co. Projects &amp; Digital Ecosystem</b></summary>
-<br/>
+## 🧩 RebWell Co. Digital Ecosystem
 
-- **🛠️ Micro-Tools &amp; Prototypes:** Browser-based finance trackers, typing drills, resume generators, quiz apps (`RebQuizeVerse`), and voice-first bookkeeping concepts (`AI Khatabook`).
-- **⚙️ Automated Publishing Pipelines:** Python scripts, GitHub Actions, RSS-to-social workflows, Make.com webhooks, and Telegram distribution bots.
-- **🎵 RebWell Records:** Independent digital music label producing &amp; releasing AI-assisted tracks across multiple genres.
-- **📚 Digital Publishing:** Print &amp; digital creator tools and books published under **RebWell Co.** (including Amazon KDP).
-
-</details>
+<div align="center">
+  <a href="https://github.com/Sahilansari-ui?tab=repositories">
+    <img width="100%" src="./ecosystem.svg" alt="RebWell Co. Digital Ecosystem" />
+  </a>
+</div>
 
 ---
 
@@ -93,15 +90,23 @@
 
 <div align="center">
 
-<img width="480" src="https://github-readme-stats.vercel.app/api?username=Sahilansari-ui&show_icons=true&theme=tokyonight&hide_border=false&border_color=1e3a8a&border_radius=14&bg_color=070b18&title_color=38bdf8&icon_color=818cf8" alt="Sahil's GitHub Stats" />
+<img width="100%" src="./stats-hud.svg" alt="Live GitHub Telemetry HUD" />
 
 <br/>
 
-<img width="480" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sahilansari-ui&layout=compact&theme=tokyonight&hide_border=false&border_color=1e3a8a&border_radius=14&bg_color=070b18&title_color=38bdf8" alt="Top Languages" />
+<img width="480" src="https://github-readme-stats.vercel.app/api?username=Sahilansari-ui&show_icons=true&theme=tokyonight&hide_border=false&border_color=38bdf8&border_radius=14&bg_color=060914&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0" alt="Sahil's GitHub Stats" />
 
 <br/>
 
-<img width="480" src="https://streak-stats.demolab.com/?user=Sahilansari-ui&theme=tokyonight&hide_border=false&border=1e3a8a&border_radius=14&background=070b18&stroke=1e293b&ring=818cf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
+<img width="480" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sahilansari-ui&layout=compact&theme=tokyonight&hide_border=false&border_color=818cf8&border_radius=14&bg_color=060914&title_color=818cf8&text_color=e2e8f0" alt="Top Languages" />
+
+<br/>
+
+<img width="480" src="https://streak-stats.demolab.com/?user=Sahilansari-ui&theme=tokyonight&hide_border=false&border=c084fc&border_radius=14&background=060914&stroke=1e293b&ring=38bdf8&fire=c084fc&currStreakLabel=38bdf8&sideLabels=cbd5e1&dates=94a3b8" alt="GitHub Streak" />
+
+<br/>
+
+<img width="100%" src="./stats-pulse.svg" alt="GitHub Live Pulse Strip" />
 
 </div>
 
