@@ -26,18 +26,18 @@
     <clipPath id="ftLineClip"><rect x="42" y="98" width="180" height="4" rx="2"/></clipPath>
 
     <clipPath id="ftTop"><rect x="82" y="9" width="0" height="19">
-      <animate attributeName="width" values="0;206;206;0;0" keyTimes="0;0.22;0.74;0.90;1" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="width" values="0;174;174;0;0" keyTimes="0;0.22;0.74;0.90;1" dur="8s" repeatCount="indefinite"/>
     </rect></clipPath>
 
     <clipPath id="ftSub1"><rect x="42" y="135" width="0" height="19">
-      <animate attributeName="width" values="0;280;280;0;0" keyTimes="0;0.18;0.38;0.48;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="width" values="0;256;256;0;0" keyTimes="0;0.18;0.38;0.48;1" dur="10s" repeatCount="indefinite"/>
     </rect></clipPath>
     <clipPath id="ftSub2"><rect x="42" y="135" width="0" height="19">
-      <animate attributeName="width" values="0;0;288;288;0;0" keyTimes="0;0.50;0.68;0.88;0.98;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="width" values="0;0;262;262;0;0" keyTimes="0;0.50;0.68;0.88;0.98;1" dur="10s" repeatCount="indefinite"/>
     </rect></clipPath>
 
-    <clipPath id="ftUrl"><rect x="614" y="93" width="0" height="21">
-      <animate attributeName="width" values="0;188;188;0;0" keyTimes="0;0.22;0.76;0.92;1" dur="8s" repeatCount="indefinite"/>
+    <clipPath id="ftUrl"><rect x="632" y="93" width="0" height="21">
+      <animate attributeName="width" values="0;174;174;0;0" keyTimes="0;0.22;0.76;0.92;1" dur="8s" repeatCount="indefinite"/>
     </rect></clipPath>
   </defs>
 
@@ -66,10 +66,10 @@
     <circle cx="62" cy="20" r="4.2" fill="#3b82f6"><animate attributeName="opacity" values="1;0.35;1" dur="1.8s" begin="1.2s" repeatCount="indefinite"/></circle>
 
     <g clip-path="url(#ftTop)">
-      <text x="82" y="24" fill="#bae6fd" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11.5">$ connect.sh --star --share</text>
+      <text x="82" y="24" textLength="174" lengthAdjust="spacingAndGlyphs" fill="#bae6fd" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11.5">$ connect.sh --star --share</text>
     </g>
-    <rect x="82" y="12" width="6.5" height="13" rx="1" fill="#38bdf8">
-      <animate attributeName="x" values="82;288;288;82;82" keyTimes="0;0.22;0.74;0.90;1" dur="8s" repeatCount="indefinite"/>
+    <rect x="84" y="12" width="6.5" height="13" rx="1" fill="#38bdf8">
+      <animate attributeName="x" values="84;258;258;84;84" keyTimes="0;0.22;0.74;0.90;1" dur="8s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="1;0;1" dur="0.55s" repeatCount="indefinite"/>
     </rect>
 
@@ -95,23 +95,23 @@
 
     <!-- Live Cycling Sub-line -->
     <g clip-path="url(#ftSub1)">
-      <text x="42" y="149" fill="#7dd3fc" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11.5">&gt; follow @Sahilansari-ui for 2027 builds</text>
+      <text x="42" y="149" textLength="256" lengthAdjust="spacingAndGlyphs" fill="#7dd3fc" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11.5">&gt; follow @Sahilansari-ui for 2027 builds</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;0.18;0.38;0.48;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>
-      <rect x="42" y="137" width="6.5" height="13" rx="1" fill="#38bdf8">
-        <animate attributeName="x" values="42;322;322;42;42" keyTimes="0;0.18;0.38;0.48;1" dur="10s" repeatCount="indefinite"/>
+      <rect x="44" y="137" width="6.5" height="13" rx="1" fill="#38bdf8">
+        <animate attributeName="x" values="44;300;300;44;44" keyTimes="0;0.18;0.38;0.48;1" dur="10s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="1;0;1" dur="0.55s" repeatCount="indefinite"/>
       </rect>
     </g>
 
     <g clip-path="url(#ftSub2)">
-      <text x="42" y="149" fill="#e9d5ff" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11.5">&gt; tg: @rebtoolbox_in &#8226; share with friends</text>
+      <text x="42" y="149" textLength="262" lengthAdjust="spacingAndGlyphs" fill="#e9d5ff" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11.5">&gt; tg: @rebtoolbox_in &#8226; share with friends</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.50;0.68;0.88;0.98;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>
-      <rect x="42" y="137" width="6.5" height="13" rx="1" fill="#c084fc">
-        <animate attributeName="x" values="42;42;330;330;42;42" keyTimes="0;0.50;0.68;0.88;0.98;1" dur="10s" repeatCount="indefinite"/>
+      <rect x="44" y="137" width="6.5" height="13" rx="1" fill="#c084fc">
+        <animate attributeName="x" values="44;44;306;306;44;44" keyTimes="0;0.50;0.68;0.88;0.98;1" dur="10s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="1;0;1" dur="0.55s" repeatCount="indefinite"/>
       </rect>
     </g>
@@ -127,10 +127,10 @@
     <text x="626" y="77" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5">live-hub.url</text>
 
     <g clip-path="url(#ftUrl)">
-      <text x="614" y="108" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12.5" font-weight="700">sahilansari-ui.github.io</text>
+      <text x="632" y="108" textLength="174" lengthAdjust="spacingAndGlyphs" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12.5" font-weight="700">sahilansari-ui.github.io</text>
     </g>
-    <rect x="614" y="96" width="7" height="14" rx="1" fill="#e0f2fe">
-      <animate attributeName="x" values="614;802;802;614;614" keyTimes="0;0.22;0.76;0.92;1" dur="8s" repeatCount="indefinite"/>
+    <rect x="634" y="96" width="7" height="14" rx="1" fill="#e0f2fe">
+      <animate attributeName="x" values="634;808;808;634;634" keyTimes="0;0.22;0.76;0.92;1" dur="8s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="1;0;1" dur="0.55s" repeatCount="indefinite"/>
     </rect>
 
