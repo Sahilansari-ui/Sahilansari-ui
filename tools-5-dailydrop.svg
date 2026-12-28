@@ -9,8 +9,8 @@
       <stop offset="55%" stop-color="#060914"/>
       <stop offset="100%" stop-color="#091529"/>
     </linearGradient>
-    <radialGradient id="ddGlow" cx="0.12" cy="0.62" r="0.38">
-      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22"/>
+    <radialGradient id="ddGlow" cx="0.12" cy="0.62" r="0.42">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="ddBtn" x1="0" y1="0" x2="1" y2="0">
@@ -21,7 +21,9 @@
 
   <g clip-path="url(#ddClip)">
     <rect x="0" y="0" width="960" height="168" fill="url(#ddBg)"/>
-    <rect x="0" y="0" width="960" height="168" fill="url(#ddGlow)"/>
+    <rect x="0" y="0" width="960" height="168" fill="url(#ddGlow)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
 
     <!-- Window Top Bar -->
     <rect x="0" y="0" width="960" height="38" fill="#0d1424"/>
@@ -30,26 +32,30 @@
     <circle cx="42" cy="19" r="5" fill="#fbbf24"/>
     <circle cx="60" cy="19" r="5" fill="#34d399"/>
 
-    <text x="82" y="23.5" fill="#94a3b8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="600">$ https://sahilansari-ui.github.io/dailydrop/ <tspan fill="#38bdf8">&#9608;</tspan></text>
+    <text x="82" y="23.5" fill="#94a3b8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="600">$ https://sahilansari-ui.github.io/dailydrop/ <tspan fill="#38bdf8">&#9608;<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
 
-    <rect x="816" y="8" width="122" height="22" rx="11" fill="#062c22" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="833" cy="19" r="3.5" fill="#34d399"/>
+    <rect x="816" y="8" width="122" height="22" rx="11" fill="#062c22" stroke="#10b981" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="833" cy="19" r="3.5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
     <text x="884" y="23" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">LIVE &#8226; 2027</text>
 
     <!-- Left Icon Square -->
-    <rect x="28" y="69" width="68" height="68" rx="14" fill="#0b223d" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.6"/>
-    <path d="M62 82C62 82 47 99.5 47 109.5C47 117.5 53.7 124 62 124C70.3 124 77 117.5 77 109.5C77 99.5 62 82 62 82Z" stroke="#38bdf8" stroke-width="3" stroke-linejoin="round" fill="#0ea5e9" fill-opacity="0.18"/>
+    <rect x="28" y="69" width="68" height="68" rx="14" fill="#0b223d" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.6"/>
+    <path d="M62 82C62 82 47 99.5 47 109.5C47 117.5 53.7 124 62 124C70.3 124 77 117.5 77 109.5C77 99.5 62 82 62 82Z" stroke="#38bdf8" stroke-width="3" stroke-linejoin="round" fill="#0ea5e9" fill-opacity="0.22"/>
     <path d="M55 110C55 113.8 57.8 116.8 61.5 117" stroke="#bae6fd" stroke-width="2.4" stroke-linecap="round"/>
 
     <!-- Main Text -->
     <text x="118" y="84" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.3">DailyDrop</text>
     <text x="118" y="110" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14.5" font-weight="500">Milk, 20L water jar, tiffin &amp; newspaper calendar with A4 bills</text>
-    <text x="118" y="135" fill="#38bdf8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">&gt; free &#8226; 7_col_calendar &#8226; digital_sign &#8226; a4_print_</text>
+    <text x="118" y="135" fill="#38bdf8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">&gt; free &#8226; 7_col_calendar &#8226; digital_sign &#8226; a4_print<tspan>_<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
 
     <!-- Open Tool Button -->
     <rect x="760" y="80" width="170" height="46" rx="12" fill="url(#ddBtn)"/>
     <text x="845" y="108" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800" letter-spacing="0.4">OPEN TOOL &#8599;</text>
   </g>
 
-  <rect x="1.5" y="1.5" width="957" height="165" rx="14" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1.6"/>
+  <rect x="1.5" y="1.5" width="957" height="165" rx="14" stroke="#38bdf8" stroke-opacity="0.58" stroke-width="1.6">
+    <animate attributeName="stroke-opacity" values="0.35;0.9;0.35" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
 </svg>
