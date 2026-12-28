@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 168" width="960" height="168" fill="none">
-  
   <defs>
     <clipPath id="ddClip">
       <rect x="1.5" y="1.5" width="957" height="165" rx="14"/>
@@ -23,25 +22,20 @@
       <stop offset="50%" stop-color="#bae6fd"/>
       <stop offset="100%" stop-color="#0ea5e9"/>
     </linearGradient>
-        <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="4.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-
   </defs>
 
-    <!-- Static Base Border + Real Glowing Running Neon Beam -->
-  <rect x="1.5" y="1.5" width="957" height="165" rx="14" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.6"/>
-  <rect x="1.5" y="1.5" width="957" height="165" rx="14" stroke="#38bdf8" stroke-width="7" stroke-dasharray="280 1940" stroke-linecap="round" opacity="0.55" filter="url(#neonGlow)">
-    <animate attributeName="stroke-dashoffset" from="2220" to="0" dur="4.2s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="1.5" y="1.5" width="957" height="165" rx="14" stroke="url(#ddBeam)" stroke-width="2.6" stroke-dasharray="280 1940" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" from="2220" to="0" dur="4.2s" repeatCount="indefinite"/>
-  </rect>
-
+  <g clip-path="url(#ddClip)">
+    <rect x="0" y="0" width="960" height="168" fill="url(#ddBg)"/>
+    <rect x="0" y="0" width="960" height="168" fill="url(#ddGlow)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
 
     <!-- Window Top Bar -->
     <rect x="0" y="0" width="960" height="38" fill="#0d1424"/>
@@ -81,8 +75,11 @@
     <text x="845" y="108" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800" letter-spacing="0.4">OPEN TOOL &#8599;</text>
   </g>
 
-  <!-- Static Base Border + Running Neon Light Beam -->
+  <!-- Static Base Border + Real Glowing Running Neon Beam -->
   <rect x="1.5" y="1.5" width="957" height="165" rx="14" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.6"/>
+  <rect x="1.5" y="1.5" width="957" height="165" rx="14" stroke="#38bdf8" stroke-width="7" stroke-dasharray="280 1940" stroke-linecap="round" opacity="0.55" filter="url(#neonGlow)">
+    <animate attributeName="stroke-dashoffset" from="2220" to="0" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
   <rect x="1.5" y="1.5" width="957" height="165" rx="14" stroke="url(#ddBeam)" stroke-width="2.6" stroke-dasharray="280 1940" stroke-linecap="round">
     <animate attributeName="stroke-dashoffset" from="2220" to="0" dur="4.2s" repeatCount="indefinite"/>
   </rect>
