@@ -16,7 +16,7 @@
 
 <br/>
 
-![Live Tools](https://img.shields.io/badge/Live_Tools-4%2B_Active-16A34A?style=flat-square)
+![Live Tools](https://img.shields.io/badge/Live_Tools-7%2B_Active-16A34A?style=flat-square)
 ![Pricing](https://img.shields.io/badge/Price-100%25_Free-7C3AED?style=flat-square)
 ![Privacy](https://img.shields.io/badge/Privacy-Client--Side-0284C7?style=flat-square)
 ![Origin](https://img.shields.io/badge/Made_In-India_%F0%9F%87%AE%F0%9F%87%B3-F97316?style=flat-square)
@@ -54,6 +54,24 @@
 
 <a href="https://sahilansari-ui.github.io/rebtyping/">
   <img width="100%" src="./tools-4-typing.svg" alt="RebTyping & Calculators" />
+</a>
+
+<br/>
+
+<a href="https://sahilansari-ui.github.io/dailydrop/">
+  <img width="100%" src="./tools-5-dailydrop.svg" alt="DailyDrop" />
+</a>
+
+<br/>
+
+<a href="https://sahilansari-ui.github.io/ratecard/">
+  <img width="100%" src="./tools-6-ratecard.svg" alt="RateCard Studio" />
+</a>
+
+<br/>
+
+<a href="https://sahilansari-ui.github.io/crewlog/">
+  <img width="100%" src="./tools-7-haajribook.svg" alt="HaajriBook" />
 </a>
 
 </div>
