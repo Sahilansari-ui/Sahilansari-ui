@@ -33,11 +33,15 @@
 
   </defs>
 
-  <g clip-path="url(#ddClip)">
-    <rect x="0" y="0" width="960" height="168" fill="url(#ddBg)"/>
-    <rect x="0" y="0" width="960" height="168" fill="url(#ddGlow)">
-      <animate attributeName="opacity" values="0.6;1;0.6" dur="3.2s" repeatCount="indefinite"/>
-    </rect>
+    <!-- Static Base Border + Real Glowing Running Neon Beam -->
+  <rect x="1.5" y="1.5" width="957" height="165" rx="14" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.6"/>
+  <rect x="1.5" y="1.5" width="957" height="165" rx="14" stroke="#38bdf8" stroke-width="7" stroke-dasharray="280 1940" stroke-linecap="round" opacity="0.55" filter="url(#neonGlow)">
+    <animate attributeName="stroke-dashoffset" from="2220" to="0" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1.5" y="1.5" width="957" height="165" rx="14" stroke="url(#ddBeam)" stroke-width="2.6" stroke-dasharray="280 1940" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" from="2220" to="0" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+
 
     <!-- Window Top Bar -->
     <rect x="0" y="0" width="960" height="38" fill="#0d1424"/>
