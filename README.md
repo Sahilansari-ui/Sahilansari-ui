@@ -16,7 +16,7 @@
 
 <br/>
 
-![Live Tools](https://img.shields.io/badge/Live_Tools-7%2B_Active-16A34A?style=flat-square)
+![Live Tools](https://img.shields.io/badge/Live_Tools-8%2B_Active-16A34A?style=flat-square)
 ![Pricing](https://img.shields.io/badge/Price-100%25_Free-7C3AED?style=flat-square)
 ![Privacy](https://img.shields.io/badge/Privacy-Client--Side-0284C7?style=flat-square)
 ![Origin](https://img.shields.io/badge/Made_In-India_%F0%9F%87%AE%F0%9F%87%B3-F97316?style=flat-square)
@@ -73,6 +73,13 @@
 <a href="https://sahilansari-ui.github.io/crewlog/">
   <img width="100%" src="./tools-7-haajribook.svg" alt="HaajriBook" />
 </a>
+
+<br/>
+
+<a href="https://sahilansari-ui.github.io/rebwell-finance/">
+  <img width="100%" src="./tools-8-rebwell-finance.svg" alt="RebWell Finance" />
+</a>
+
 
 </div>
 
