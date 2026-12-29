@@ -119,21 +119,14 @@
 
 <br/>
 
-<img width="480" src="https://github-readme-stats.vercel.app/api?username=Sahilansari-ui&show_icons=true&theme=tokyonight&hide_border=false&border_color=38bdf8&border_radius=14&bg_color=060914&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0" alt="Sahil's GitHub Stats" />
-
-<br/>
-
-<img width="480" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sahilansari-ui&layout=compact&theme=tokyonight&hide_border=false&border_color=818cf8&border_radius=14&bg_color=060914&title_color=818cf8&text_color=e2e8f0" alt="Top Languages" />
-
-<br/>
-
-<img width="480" src="https://streak-stats.demolab.com/?user=Sahilansari-ui&theme=tokyonight&hide_border=false&border=c084fc&border_radius=14&background=060914&stroke=1e293b&ring=38bdf8&fire=c084fc&currStreakLabel=38bdf8&sideLabels=cbd5e1&dates=94a3b8" alt="GitHub Streak" />
+<img width="100%" src="./stats-board.svg" alt="Sahil's GitHub Stats, Streak & Languages" />
 
 <br/>
 
 <img width="100%" src="./stats-pulse.svg" alt="GitHub Live Pulse Strip" />
 
 </div>
+
 
 ---
 
